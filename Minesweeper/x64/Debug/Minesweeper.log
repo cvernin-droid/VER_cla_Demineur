@@ -1,0 +1,5 @@
+﻿  Grid.c
+  main.c
+C:\Users\CHRISTIAN\Downloads\MinesweeperCSFML.Hollow\Minesweeper\Grid.c(289,13): warning C4101: 'mousePos' : variable locale non référencée
+  Génération de code en cours...
+  Minesweeper.vcxproj -> C:\Users\CHRISTIAN\Downloads\MinesweeperCSFML.Hollow\x64\Debug\Minesweeper.exe
